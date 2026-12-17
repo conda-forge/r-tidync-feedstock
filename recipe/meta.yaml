@@ -3,7 +3,7 @@
 
 package:
   name: r-tidync
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: b2b2a0b407b0b39fd1acfda1ae15ec594dfb6b0bbf7834d527e7409139d7f7a4
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
